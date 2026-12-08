@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Merzifon Ziya Paşa Kız Mesleki ve Teknik Anadolu Lisesi Yiyecek ve İçecek Hizmetleri alanı için Merzifon ve Amasya yöresel yemekleri tanıtım kitapçığı.">
-  <meta name="theme-color" content="#152330">
-  <title>Merzifon Sofrası | Yöresel Yemekler Kitapçığı</title>
+  <meta name="theme-color" content="#241817">
+  <title>Yöresel Tatlar | Merzifon ve Amasya Mutfağı Tanıtım Kitapçığı</title>
   <link rel="icon" href="assets/simge.png">
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="style.css">
@@ -15,29 +15,37 @@
 <a class="skip" href="#ana">İçeriğe geç</a>
 <header class="site-header" id="bas">
   <div class="wrap header-row">
-    <a class="brand" href="#bas"><img src="assets/simge.png" width="42" height="42" alt=""><span>Merzifon <em>Sofrası</em></span></a>
-    <nav aria-label="Ana menü"><a href="#lezzetler">Lezzetler</a><a href="#okul">Okul ve alan</a><a href="#kaynaklar">Kaynaklar</a></nav>
+    <a class="brand" href="#bas"><img src="assets/simge.png" width="42" height="42" alt=""><span>Yöresel <em>Tatlar</em></span></a>
+    <nav aria-label="Ana menü"><a href="#lezzetler">Menü</a><a href="#okul">Okul ve alan</a><a href="#kaynaklar">Kaynaklar</a></nav>
     <button class="print-button" type="button" data-print>Kitapçığı yazdır</button>
   </div>
 </header>
 <main id="ana">
   <section class="hero" aria-labelledby="baslik">
-    <div class="hero-copy">
-      <p class="kicker"><span></span> AMASYA · MERZİFON</p>
-      <h1 id="baslik">Merzifon<br><em>Sofrası</em></h1>
-      <p class="hero-intro">Merzifon keşkeğinden Amasya çöreğine, yörenin mutfak kültürünü altı lezzetle keşfedin.</p>
-      <a class="primary" href="#lezzetler">Lezzetleri keşfet</a>
-      <div class="hero-school"><strong>Yiyecek ve İçecek Hizmetleri</strong><br>Merzifon Ziya Paşa Kız Mesleki ve Teknik Anadolu Lisesi</div>
-    </div>
     <figure class="hero-image">
-      <img src="assets/kapak.webp" width="1450" height="967" fetchpriority="high" alt="Bakır tavada kırmızı biberli yağla sunulan keşkek">
+      <img src="assets/kapak.webp" srcset="assets/kapak-mobil.webp 780w, assets/kapak.webp 1480w" sizes="(max-width: 680px) 100vw, 1000px" width="1480" height="987" fetchpriority="high" alt="Mum ışığında koyu renk seramik tabakta sunulan Merzifon keşkeği">
       <figcaption><span>MERZİFON USULÜ</span> Keşkek</figcaption>
     </figure>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="kicker"><span></span> MERZİFON · AMASYA</p>
+        <h1 id="baslik">Yöresel <em>Tatlar</em></h1>
+        <p class="hero-intro">Merzifon ve Amasya Mutfağı Tanıtım Kitapçığı</p>
+        <a class="primary" href="#lezzetler">Menüyü incele</a>
+      </div>
+    </div>
   </section>
+  <div class="school-credit">
+    <div class="wrap">
+      <strong>Yiyecek ve İçecek Hizmetleri</strong>
+      <span>Merzifon Ziya Paşa Kız Mesleki ve Teknik Anadolu Lisesi</span>
+    </div>
+  </div>
   <section class="collection wrap" id="lezzetler" aria-labelledby="lezzet-baslik">
     <div class="section-head">
-      <div><p class="kicker"><span></span> YÖRESEL YEMEKLER KİTAPÇIĞI</p><h2 id="lezzet-baslik">Yörenin lezzetleri</h2></div>
-      <p>Kartları açarak yemeklerin malzemelerini, hazırlama yöntemlerini ve servis önerilerini inceleyin.</p>
+      <div class="ornament" aria-hidden="true"><span></span></div>
+      <h2 id="lezzet-baslik">Yöre Menüsü</h2>
+      <p>Merzifon keşkeğinden Amasya çöreğine, yörenin mutfağından altı lezzet.</p>
     </div>
     <div class="filters" aria-label="Yemek kategorileri">
       <button type="button" aria-pressed="true" data-filter="all">Tümü</button>
@@ -48,7 +56,7 @@
     </div>
     <p class="sr-only" id="sonuc" role="status"></p>
     <div class="dish-grid" id="yemekler"></div>
-    <noscript><p>Yemek kartlarını görüntülemek için tarayıcınızda JavaScript’i etkinleştirin.</p></noscript>
+    <noscript><p>Menüyü görüntülemek için tarayıcınızda JavaScript’i etkinleştirin.</p></noscript>
   </section>
   <section class="school" id="okul" aria-labelledby="okul-baslik">
     <div class="wrap school-grid">
@@ -60,12 +68,12 @@
       </div>
       <aside class="workshop" aria-labelledby="atolye-baslik">
         <h3 id="atolye-baslik">Atölyede tadım menüsü</h3>
-        <p>Toyga çorbasıyla başlayın, Merzifon usulü keşkekle devam edin ve elma tatlısıyla bitirin.</p>
-        <ol>
-          <li>Hazırlığa başlamadan malzemeleri ve servis kaplarını porsiyon sayısına göre ayırın.</li>
-          <li>Sıcak yemekleri sıcak, elma tatlısını soğutulmuş olarak sunun.</li>
-          <li>Servis kartlarında yemeğin yöresini ve kullanılan alerjenleri belirtin.</li>
+        <ol class="tasting-menu">
+          <li><span>Başlangıç</span> Toyga Çorbası</li>
+          <li><span>Ana yemek</span> Merzifon Keşkeği</li>
+          <li><span>Tatlı</span> Elma Tatlısı</li>
         </ol>
+        <p>Porsiyonları önceden planlayın. Sıcak yemekleri sıcak, elma tatlısını soğuk sunun. Servis kartlarında yöreyi ve alerjenleri belirtin.</p>
       </aside>
     </div>
   </section>
@@ -82,7 +90,7 @@
     </ul>
   </section>
 </main>
-<footer><div class="wrap footer-row"><span>Merzifon Sofrası · Yöresel Yemekler Tanıtım Kitapçığı</span><a href="#bas">Başa dön</a></div></footer>
+<footer><div class="wrap footer-row"><span>Yöresel Tatlar · Merzifon ve Amasya Mutfağı Tanıtım Kitapçığı</span><a href="#bas">Başa dön</a></div></footer>
 <dialog id="tarif" aria-labelledby="tarif-baslik">
   <form method="dialog"><button class="close" aria-label="Tarifi kapat" autofocus>×</button></form>
   <div id="tarif-icerik"></div>

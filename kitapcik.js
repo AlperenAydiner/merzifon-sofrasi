@@ -76,14 +76,19 @@ function ayrinti(yemek) {
   </dl><a class="text-link" href="${yemek.kaynak}">Yöresel mutfak kaynağı</a>`;
 }
 
-liste.innerHTML = yemekler.map((yemek, i) => `
+const kategoriSirasi = ['corba', 'ana', 'hamur', 'tatli'];
+const menu = yemekler.map((yemek, i) => ({ yemek, i })).sort(
+  (a, b) => kategoriSirasi.indexOf(a.yemek.kategori) - kategoriSirasi.indexOf(b.yemek.kategori)
+);
+
+liste.innerHTML = menu.map(({ yemek, i }) => `
   <article class="dish" data-category="${yemek.kategori}">
-    <img class="dish-image" src="assets/yemek-${i}.webp" width="502" height="502" loading="lazy" alt="${yemek.gorsel}">
+    <img class="dish-image" src="assets/yemek-${i}.webp" width="502" height="502" alt="${yemek.gorsel}">
     <div class="dish-copy">
       <p class="dish-meta"><span>${yemek.etiket}</span> ${yemek.yore}</p>
       <h3>${yemek.ad}</h3>
       <p>${yemek.ozet}</p>
-      <button class="detail-button" type="button" data-recipe="${i}" aria-label="${yemek.ad} ayrıntılarını incele">Ayrıntıları incele <span aria-hidden="true">+</span></button>
+      <button class="detail-button" type="button" data-recipe="${i}" aria-label="${yemek.ad} ayrıntılarını incele">Yemek ayrıntıları <span aria-hidden="true">+</span></button>
       <div class="print-details">${ayrinti(yemek)}</div>
     </div>
   </article>
