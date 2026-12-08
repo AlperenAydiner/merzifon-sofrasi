@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Merzifon Ziya Paşa Kız Mesleki ve Teknik Anadolu Lisesi Yiyecek ve İçecek Hizmetleri alanı için Merzifon ve Amasya yöresel yemekleri tanıtım kitapçığı.">
+  <meta name="theme-color" content="#152330">
+  <title>Merzifon Sofrası | Yöresel Yemekler Kitapçığı</title>
+  <link rel="icon" href="assets/simge.png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="kitapcik.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#ana">İçeriğe geç</a>
+<header class="site-header" id="bas">
+  <div class="wrap header-row">
+    <a class="brand" href="#bas"><img src="assets/simge.png" width="42" height="42" alt=""><span>Merzifon <em>Sofrası</em></span></a>
+    <nav aria-label="Ana menü"><a href="#lezzetler">Lezzetler</a><a href="#okul">Okul ve alan</a><a href="#kaynaklar">Kaynaklar</a></nav>
+    <button class="print-button" type="button" data-print>Kitapçığı yazdır</button>
+  </div>
+</header>
+<main id="ana">
+  <section class="hero" aria-labelledby="baslik">
+    <div class="hero-copy">
+      <p class="kicker"><span></span> AMASYA · MERZİFON</p>
+      <h1 id="baslik">Merzifon<br><em>Sofrası</em></h1>
+      <p class="hero-intro">Merzifon keşkeğinden Amasya çöreğine, yörenin mutfak kültürünü altı lezzetle keşfedin.</p>
+      <a class="primary" href="#lezzetler">Lezzetleri keşfet</a>
+      <div class="hero-school"><strong>Yiyecek ve İçecek Hizmetleri</strong><br>Merzifon Ziya Paşa Kız Mesleki ve Teknik Anadolu Lisesi</div>
+    </div>
+    <figure class="hero-image">
+      <img src="assets/kapak.webp" width="1450" height="967" fetchpriority="high" alt="Bakır tavada kırmızı biberli yağla sunulan keşkek">
+      <figcaption><span>MERZİFON USULÜ</span> Keşkek</figcaption>
+    </figure>
+  </section>
+  <section class="collection wrap" id="lezzetler" aria-labelledby="lezzet-baslik">
+    <div class="section-head">
+      <div><p class="kicker"><span></span> YÖRESEL YEMEKLER KİTAPÇIĞI</p><h2 id="lezzet-baslik">Yörenin lezzetleri</h2></div>
+      <p>Kartları açarak yemeklerin malzemelerini, hazırlama yöntemlerini ve servis önerilerini inceleyin.</p>
+    </div>
+    <div class="filters" aria-label="Yemek kategorileri">
+      <button type="button" aria-pressed="true" data-filter="all">Tümü</button>
+      <button type="button" aria-pressed="false" data-filter="corba">Çorbalar</button>
+      <button type="button" aria-pressed="false" data-filter="ana">Ana yemekler</button>
+      <button type="button" aria-pressed="false" data-filter="hamur">Hamur işleri</button>
+      <button type="button" aria-pressed="false" data-filter="tatli">Tatlılar</button>
+    </div>
+    <p class="sr-only" id="sonuc" role="status"></p>
+    <div class="dish-grid" id="yemekler"></div>
+    <noscript><p>Yemek kartlarını görüntülemek için tarayıcınızda JavaScript’i etkinleştirin.</p></noscript>
+  </section>
+  <section class="school" id="okul" aria-labelledby="okul-baslik">
+    <div class="wrap school-grid">
+      <div>
+        <p class="kicker"><span></span> OKUL VE ALAN</p>
+        <h2 id="okul-baslik">Merzifon Ziya Paşa Kız Mesleki ve Teknik Anadolu Lisesi</h2>
+        <p>Okul, Merzifon’un Harmanlar Mahallesi’nde yer alıyor. Yiyecek ve İçecek Hizmetleri alanının öğretmen ve öğrencileri, Mayıs 2026’da “Maarifin Kalbinde Marifetli Gençlik” etkinliği kapsamında Atatürk’ün sevdiği yemekleri okul atölyesinde hazırlayıp tadım için sundu.</p>
+        <a class="text-link" href="https://merzifonziyapasa.meb.k12.tr/tema/okulumuz_hakkinda.php">Okulun MEB sayfası</a>
+      </div>
+      <aside class="workshop" aria-labelledby="atolye-baslik">
+        <h3 id="atolye-baslik">Atölyede tadım menüsü</h3>
+        <p>Toyga çorbasıyla başlayın, Merzifon usulü keşkekle devam edin ve elma tatlısıyla bitirin.</p>
+        <ol>
+          <li>Hazırlığa başlamadan malzemeleri ve servis kaplarını porsiyon sayısına göre ayırın.</li>
+          <li>Sıcak yemekleri sıcak, elma tatlısını soğutulmuş olarak sunun.</li>
+          <li>Servis kartlarında yemeğin yöresini ve kullanılan alerjenleri belirtin.</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+  <section class="wrap sources" id="kaynaklar" aria-labelledby="kaynak-baslik">
+    <div><p class="kicker"><span></span> KİTAPÇIK HAKKINDA</p><h2 id="kaynak-baslik">Kaynaklar</h2>
+      <p>Hazırlama ve servis notları eğitim amaçlı özetlerdir. Yemek görselleri yapay zekâyla üretilmiş temsili görsellerdir.</p>
+    </div>
+    <ul>
+      <li><a href="https://merzifonziyapasa.meb.k12.tr/tema/okulumuz_hakkinda.php">MEB · Okulumuz hakkında</a></li>
+      <li><a href="https://merzifonziyapasa.meb.k12.tr/icerikler/maarifin-kalbinde-marifetli-gen%C3%A7lik_17523141.html">MEB · Yiyecek ve İçecek Hizmetleri atölye etkinliği</a></li>
+      <li><a href="https://amasya.ktb.gov.tr/TR-59566/yore-mutfagi.html">Amasya İl Kültür ve Turizm Müdürlüğü · Yöre mutfağı</a></li>
+      <li><a href="https://amasya.ktb.gov.tr/TR-59567/keskek.html">Amasya İl Kültür ve Turizm Müdürlüğü · Merzifon ve Amasya usulü keşkek</a></li>
+      <li><a href="https://amasya.ktb.gov.tr/TR-59571/amasya-misket-elmasi.html">Amasya İl Kültür ve Turizm Müdürlüğü · Amasya misket elması</a></li>
+    </ul>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><span>Merzifon Sofrası · Yöresel Yemekler Tanıtım Kitapçığı</span><a href="#bas">Başa dön</a></div></footer>
+<dialog id="tarif" aria-labelledby="tarif-baslik">
+  <form method="dialog"><button class="close" aria-label="Tarifi kapat" autofocus>×</button></form>
+  <div id="tarif-icerik"></div>
+</dialog>
+</body>
+</html>
